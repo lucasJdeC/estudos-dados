@@ -15,7 +15,7 @@ Erros e dúvidas entram de propósito: são a parte que mostra evolução quando
 
 ## Trilha
 
-1. **SQL** — em andamento (consultas, filtros, ordenação, agregações; próximos: AVG, JOIN, HAVING, subquery, UPDATE)
+1. **SQL** — em andamento (consultas, filtros, ordenação, agregações; próximos: subquery, UPDATE, LEFT JOIN)
 2. **Power BI** — a seguir
 3. **Python** — depois
 4. Estatística e análise, Git/GitHub no dia a dia e, mais tarde, machine learning
@@ -25,6 +25,7 @@ Erros e dúvidas entram de propósito: são a parte que mostra evolução quando
 ### SQL
 
 - [07/12/2026 — Sessão 01: SELECT, WHERE, ORDER BY e GROUP BY](sql/2026-12-07-sessao-01/anotacoes.md) · [exercícios](sql/2026-12-07-sessao-01/exercicios.sql)
+- [22/12/2026 — Sessão 02: AVG, JOIN e HAVING](sql/2026-12-22-sessao-02/anotacoes.md) · [exercícios](sql/2026-12-22-sessao-02/exercicios.sql)
 
 ## Estrutura
 
